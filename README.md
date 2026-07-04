@@ -69,13 +69,11 @@ To showcase this project effectively:
 └── ML/               # Python-based diagnostic engines
 ```
 
----
 
 ## 🚀 Getting Started
 1.  **Backend:** `cd Backend && npm start`
 2.  **ML Services:** Launch the FastAPI servers for Anemia, Cardio, and Jaundice.
 3.  **Frontend:** Open `index.html` in any modern browser.
 
----
 
 **Developed with ❤️ for mothers and clinicians everywhere.**
